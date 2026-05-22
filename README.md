@@ -1,0 +1,2 @@
+# stocks
+Daily stock analysis
